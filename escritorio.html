@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Escritório</title>
+
+<style>
+/* Caixa de texto escondida */
+.popup {
+    width: 80%;
+    max-width: 600px;
+    padding: 20px;
+    background: #fff;
+    border: 9px solid brown;
+    border-radius: 10px;
+    margin: 40px auto;
+    display: none;
+    font-family: Arial, sans-serif;
+}
+
+/* Mostrar quando for o alvo */
+.popup:target {
+    display: block;   /* Agora aparece no fluxo normal da página */
+}
+
+/* Botão fechar */
+.fechar {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 10px;
+    background: brown;
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+}
+</style>
+
+</head>
+
+<body>
+<p style="font-size: 30px; color: brown"> MYLENIUM SOFTWARE</p>
+    <img src="escritorio.AVIF"
+         alt="Sala de escritório com vários setores"
+         usemap="#escritorio"
+         width="500"
+         height="400"
+         style="display:block; margin:auto;">
+
+<map name="escritorio">
+
+    <!-- Área VERDE → RH -->
+    <area shape="rect"
+          coords="0,0,237,391"
+          href="#rh"
+          alt="Área Verde">
+
+    <!-- Área ROSA → Marketing -->
+    <area shape="rect"
+          coords="287,98,325,323"
+          href="#marketing"
+          alt="Área Rosa">
+
+    <!-- Área VERMELHA → Diretoria -->
+    <area shape="rect"
+          coords="362,128,425,263"
+          href="#diretoria"
+          alt="Área Vermelha">
+
+    <!-- Área AZUL → Recepção -->
+    <area shape="rect"
+          coords="459,105,494,353"
+          href="#recepcao"
+          alt="Área Azul">
+
+</map>
+
+
+<!-- POP-UPS aparecem ABAIXO da imagem -->
+
+<div id="rh" class="popup">
+    <h1><pre>RH</pre></h1>
+    <hr>
+    <pre style="font-size: 15px;">Responsável por recrutamento, gestão de pessoas e suporte
+aos colaboradores.</pre>
+    <a href="#" class="fechar">Fechar</a>
+</div>
+
+<div id="marketing" class="popup">
+    <pre><h1>Marketing</h1></pre>
+    <hr>
+   <pre style="font-size: 15px;">Setor encarregado de comunicação, campanhas e divulgação da empresa.</pre>
+    <a href="#" class="fechar">Fechar</a>
+</div>
+
+<div id="diretoria" class="popup">
+    <pre><h1>Diretoria</h1></pre>
+    <hr>
+    <pre style="font-size: 15px;">Espaço reservado para decisões estratégicas e administração geral.</pre>
+    <a href="#" class="fechar">Fechar</a>
+</div>
+
+<div id="recepcao" class="popup">
+    <pre><h1>Recepção</h1></pre>
+    <hr>
+    <pre style="font-size: 15px;">Primeiro ponto de contato com visitantes e atendimento inicial.</pre>
+    <a href="#" class="fechar">Fechar</a>
+</div>
+
+</body>
+</html>
